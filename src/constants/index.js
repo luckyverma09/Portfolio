@@ -108,7 +108,7 @@ const experiences = [
     company_name: 'GLA University',
     icon: gla,
     iconBg: '#383E56',
-    date: 'Aug 2021 - May 2025',
+    date: 'Aug 2021 - July 2025',
     points: [
       ' Proficient in key computer science domains, including Operating Systems (OS), Database Management Systems (DBMS), Computer Networks (CN), and Data Structures and Algorithms (DSA), showcasing a solid academic background.',
       'Well-versed in Java, with hands-on experience in core Java concepts and Java 8+ features, enabling efficient problem-solving and application development.',
