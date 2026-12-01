@@ -6,6 +6,8 @@ import web from './web.png';
 import github from './github.png';
 import menu from './menu.svg';
 import close from './close.svg';
+import linkedin from './linkedin.svg';
+import twitter from './twitter.svg';
 
 import css from './tech/css.png';
 import git from './tech/git.png';
@@ -20,13 +22,13 @@ import gla from './company/gla.png';
 
 import helpyChat from './project/helpyChat.png';
 import amazonClone from './project/amazonClone.png';
-import tickTacToe from './project/tickTacToe.png';  
-import rockPaperScissor from './project/rockPaperScissor.png';  
-import currencyConverter from './project/currencyConvertor.png';  
-import weatherApp from './project/weatherApp.png';  
-import vCall from './project/vCall.png';  
-import brainBoard from './project/brainBoard.png';  
-import imageHub from './project/imageHub.png';  
+import tickTacToe from './project/tickTacToe.png';
+import rockPaperScissor from './project/rockPaperScissor.png';
+import currencyConverter from './project/currencyConvertor.png';
+import weatherApp from './project/weatherApp.png';
+import vCall from './project/vCall.png';
+import brainBoard from './project/brainBoard.png';
+import imageHub from './project/imageHub.png';
 
 
 
@@ -39,6 +41,8 @@ export {
   github,
   menu,
   close,
+  linkedin,
+  twitter,
   css,
   git,
   html,

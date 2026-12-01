@@ -3,16 +3,13 @@ import { BrowserRouter } from 'react-router-dom';
 import {
   Hero,
   Navbar,
+  Footer,
   About,
-  Tech,
   Experience,
+  Tech,
   Works,
   Feedbacks,
   Contact,
-  // CanvasLoader,
-  // EarthCanvas,
-  // BallCanvas,
-  // ComputersCanvas,
   StarsCanvas,
 } from './components';
 
@@ -20,7 +17,7 @@ const App = () => {
   return (
     <BrowserRouter>
       <div className='relative z-0 bg-primary'>
-        <div className='bg-hero-pattern bg-cover bg-no-repeat bg-center'>
+        <div className='relative z-10'>
           <Navbar />
           <Hero />
         </div>
@@ -29,10 +26,11 @@ const App = () => {
         <Tech />
         <Works />
         <Feedbacks />
-        <div className='relative z-0'>
+        <div className='relative z-10'>
           <Contact />
           <StarsCanvas />
         </div>
+        <Footer />
       </div>
     </BrowserRouter>
   );
