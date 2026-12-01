@@ -277,7 +277,7 @@ const projects = [
   {
     name: 'Tic Tac Toe',
     description:
-      'This is a simple implementation of the classic Tic-Tac-Toe game using TML, CSS, and JavaScript. This project provides a web-based Tic-Tac-Toe game here two players can take turns to play and try to win the game.',
+      'This is a simple implementation of the classic Tic-Tac-Toe game using HTML, CSS, and JavaScript. This project provides a web-based Tic-Tac-Toe game where two players can take turns to play and try to win the game.',
     tags: [
       {
         name: 'html',
@@ -316,7 +316,7 @@ const projects = [
       },
     ],
     image: rockPaperScissor,
-    source_code_link: 'https://github.com/luckyverma09/Tic-Tac-Toe/',
+    source_code_link: 'https://github.com/luckyverma09/Rock-Paper-Scissors/',
   },
 
   //amazon ui clone
